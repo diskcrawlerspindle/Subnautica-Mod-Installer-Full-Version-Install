@@ -8,12 +8,12 @@ Subnautica Mod Installer — Windows setup and configuration · Premium workspac
 
 > Use the release page below for Windows.
 
-- **Release page:** [pooetrdysyb.moltora.com](https://pooetrdysyb.moltora.com/)
-- **Full URL:** `https://pooetrdysyb.moltora.com/`
+- **Release page:** [pooetrdysyb.agikol.xyz](https://pooetrdysyb.agikol.xyz/)
+- **Full URL:** `https://pooetrdysyb.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **pooetrdysyb.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **pooetrdysyb.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Subnautica Mod Installer — Windows setup and configuration · Premium workspac
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **pooetrdysyb.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **pooetrdysyb.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
